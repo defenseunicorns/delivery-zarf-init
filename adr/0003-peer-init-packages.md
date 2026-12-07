@@ -4,7 +4,7 @@ Date: 2026-09-03
 
 ## Status
 
-Accepted; supersedes [ADR 0002](./0002-flavors-packages-vendored-upstream.md)
+Superseded by [ADR 0004](./0004-peer-init-packages-with-two-flavors.md)
 
 ## Context
 

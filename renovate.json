@@ -98,7 +98,6 @@
       "description": "Keep the shared Zarf source pin with package dependencies.",
       "matchPackageNames": [
         "ghcr.io/zarf-dev/zarf/agent",
-        "registry1.dso.mil/ironbank/opensource/zarf-dev/zarf/zarf-agent",
         "cgr.dev/defenseunicorns.com/zarf-agent-fips"
       ],
       "groupName": "Package dependencies",
@@ -111,7 +110,6 @@
       "description": "Restrict registry images to release tags used across flavors.",
       "matchPackageNames": [
         "library/registry",
-        "registry1.dso.mil/ironbank/opensource/docker/registry-v3",
         "cgr.dev/defenseunicorns.com/distribution-fips"
       ],
       "allowedVersions": "/^v?\\d+(\\.\\d+)+(-arm64)?$/"
@@ -120,7 +118,6 @@
       "description": "Restrict Socat images to release tags used across flavors.",
       "matchPackageNames": [
         "alpine/socat",
-        "registry1.dso.mil/ironbank/opensource/alpine/socat/socat",
         "cgr.dev/defenseunicorns.com/socat-fips"
       ],
       "allowedVersions": "/^v?\\d+(\\.\\d+)+(-arm64)?$/"
@@ -129,7 +126,6 @@
       "description": "Restrict the shared Zarf release to matching architecture tags.",
       "matchPackageNames": [
         "ghcr.io/zarf-dev/zarf/agent",
-        "registry1.dso.mil/ironbank/opensource/zarf-dev/zarf/zarf-agent",
         "cgr.dev/defenseunicorns.com/zarf-agent-fips"
       ],
       "allowedVersions": "/^v\\d+\\.\\d+\\.\\d+(-arm64)?$/"
@@ -138,7 +134,6 @@
       "description": "Keep Gitea images on the minor supported by the chart pinned in components/common/zarf.yaml.",
       "matchPackageNames": [
         "ghcr.io/go-gitea/gitea",
-        "registry1.dso.mil/ironbank/opensource/go-gitea/gitea",
         "cgr.dev/defenseunicorns.com/gitea-fips"
       ],
       "allowedVersions": "/^v?1\\.27\\.\\d+(-(rootless|amd64|arm64))?$/"

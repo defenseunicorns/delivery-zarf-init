@@ -38,7 +38,7 @@ jobs:
       fail-fast: false
       matrix:
         package: [init, init-agent-only, init-gitea]
-        flavor: [upstream, registry1, unicorn]
+        flavor: [upstream, unicorn]
     steps:
       - uses: actions/checkout@v7.0.1
         with:

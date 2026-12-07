@@ -1,8 +1,8 @@
 # Zarf Init packages for Delivery
 
 This repository releases three customized [Zarf init](https://docs.zarf.dev/ref/init-package/)
-packages. Each package is created for the `upstream`, `registry1`, and `unicorn` image flavors and
-for amd64 and arm64.
+packages. Each package is created for the `upstream` and `unicorn` image flavors and for amd64 and
+arm64.
 
 The package definitions import the upstream `zarf-dev/zarf` package sources at the Zarf version
 pinned by `ZARF_SOURCE_VERSION`. Shared values passthrough, health checks, and chart overrides live
@@ -22,7 +22,6 @@ The `unicorn` packages publish beneath
 ## Flavors
 
 - `upstream` uses the upstream Zarf, Docker Registry, Socat, and Gitea images.
-- `registry1` uses Iron Bank images. Its arm64 images use explicit `-arm64` tags.
 - `unicorn` uses Defense Unicorns Chainguard FIPS images.
 
 Each package has an independent entry in `releaser.yaml`. OCI tags use
@@ -81,14 +80,13 @@ Run the complete repository gate with `hk check --all`.
 Select another package or flavor with task variables:
 
 ```bash
-uds run create-dev-package --set PACKAGE=init-agent-only --set FLAVOR=registry1
+uds run create-dev-package --set PACKAGE=init-agent-only --set FLAVOR=upstream
 uds run create-dev-package --set PACKAGE=init-gitea --set FLAVOR=unicorn --set ARCH=arm64
 ```
 
 The package names accepted by `PACKAGE` are `init`, `init-agent-only`, and `init-gitea`.
 
-Building `registry1` requires Iron Bank registry credentials. Building `unicorn` requires access to
-`cgr.dev/defenseunicorns.com`.
+Building `unicorn` requires access to `cgr.dev/defenseunicorns.com`.
 
 The vendoring task checks out only the upstream Zarf package definitions needed by these packages.
 All flavors use the shared `ZARF_SOURCE_VERSION` pin and validation requires their agent and release
@@ -102,8 +100,8 @@ the conventional `80`, `443`, and `6550` ports. Override the `K3D_*_PORT` task v
 
 Pull requests:
 
-- create all three packages for arm64 across all three flavors on trusted pull requests;
-- install-test the registry-bearing packages across all three flavors on trusted pull requests;
+- create all three packages for arm64 across both flavors on trusted pull requests;
+- install-test the registry-bearing packages across both flavors on trusted pull requests;
 - create every public upstream package and install-test its registry-bearing packages on forks and Dependabot; and
 - validate Zarf values schemas and passthrough.
 
