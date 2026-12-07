@@ -18,7 +18,7 @@ not exist when an init package runs.
 ## Imported flavors
 
 Package manifests import `components/zarf.yaml`, which defines every `only.flavor` selector. The
-validator's `flavors` finding does not resolve that import; CI creates and tests all three flavors.
+validator's `flavors` finding does not resolve that import; CI creates and tests both flavors.
 
 ## Shared workflows
 

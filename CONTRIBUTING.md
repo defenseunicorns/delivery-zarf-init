@@ -26,7 +26,7 @@ hk check --all
 ```
 
 Select a release with `PACKAGE` and `FLAVOR`. The valid package names are `init`,
-`init-agent-only`, and `init-gitea`; the valid flavors are `upstream`, `registry1`, and `unicorn`.
+`init-agent-only`, and `init-gitea`; the valid flavors are `upstream` and `unicorn`.
 
 ```bash
 uds run test-install --set PACKAGE=init-gitea --set FLAVOR=upstream

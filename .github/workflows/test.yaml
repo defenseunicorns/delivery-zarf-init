@@ -46,7 +46,7 @@ jobs:
           TRUSTED_PR: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]' }}
         run: |
           if [ "$TRUSTED_PR" = "true" ]; then
-            echo 'flavors=["upstream","registry1","unicorn"]' >> "$GITHUB_OUTPUT"
+            echo 'flavors=["upstream","unicorn"]' >> "$GITHUB_OUTPUT"
           else
             echo 'flavors=["upstream"]' >> "$GITHUB_OUTPUT"
           fi
@@ -107,8 +107,6 @@ jobs:
         run: |
           echo "MARU_AUTH=\"{\"raw.githubusercontent.com\": \"${{ secrets.GITHUB_TOKEN }}\"}\"" >> "$GITHUB_ENV"
           uds run actions:setup-environment \
-            --set REGISTRY1_USERNAME="${{ secrets.IRON_BANK_ROBOT_USERNAME }}" \
-            --set REGISTRY1_PASSWORD="${{ secrets.IRON_BANK_ROBOT_PASSWORD }}" \
             --set GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" \
             --set CHAINGUARD_IDENTITY="${{ secrets.CHAINGUARD_IDENTITY }}"
 
@@ -151,8 +149,6 @@ jobs:
         run: |
           echo "MARU_AUTH=\"{\"raw.githubusercontent.com\": \"${{ secrets.GITHUB_TOKEN }}\"}\"" >> "$GITHUB_ENV"
           uds run actions:setup-environment \
-            --set REGISTRY1_USERNAME="${{ secrets.IRON_BANK_ROBOT_USERNAME }}" \
-            --set REGISTRY1_PASSWORD="${{ secrets.IRON_BANK_ROBOT_PASSWORD }}" \
             --set GH_TOKEN="${{ secrets.GITHUB_TOKEN }}" \
             --set CHAINGUARD_IDENTITY="${{ secrets.CHAINGUARD_IDENTITY }}"
 

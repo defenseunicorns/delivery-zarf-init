@@ -34,12 +34,6 @@ components:
     import:
       path: common
     only:
-      flavor: registry1
-  - name: zarf-agent
-    required: true
-    import:
-      path: common
-    only:
       flavor: unicorn
 
   - name: git-server
