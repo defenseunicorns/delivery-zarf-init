@@ -9,17 +9,17 @@ package:
       agent_image_domain: ghcr.io/
       agent_image: zarf-dev/zarf/agent
       # renovate-digest: datasource=docker depName=ghcr.io/zarf-dev/zarf/agent versioning=docker
-      agent_image_tag: v1.0.1@sha256:93b1cf3533cf8a0ffaedc74d0123f1ba09c70f0c3fd5cfca341e33a58118bfdb
+      agent_image_tag: v1.1.0@sha256:cbc449bb4da007e3c86972adb56fae2def2bbd12dde38df41fc821e5b4ff4933
 
       registry_image_domain: docker.io/
       registry_image: library/registry
       # renovate-digest: datasource=docker depName=library/registry versioning=docker
-      registry_image_tag: 3.1.2@sha256:52b489ad8e6f40d1a676702e3ce398ec796ce38f08fbb786e1f324baa12d84b8
+      registry_image_tag: 3.1.3@sha256:0048f150f897f13caeb4874e7a9c581792c6a7a101f60b024ddec7d81835cf89
 
       proxy_image_domain: docker.io/
       proxy_image: alpine/socat
       # renovate-digest: datasource=docker depName=alpine/socat versioning=docker
-      proxy_image_tag: 1.8.1.3@sha256:22c2a5781660f23fa678ff560312fc1bc208a989efa03a7c445ea9a27df3a0ca
+      proxy_image_tag: 1.8.1.3@sha256:69916bf473bafbb55ca66f8cc6e4d965f6e4999d486d16e4c126eae1a44e57f2
 
       # Keep Gitea on the chart-supported minor.
       # renovate-digest: datasource=docker depName=ghcr.io/go-gitea/gitea versioning=docker

@@ -9,17 +9,17 @@ package:
       agent_image_domain: cgr.dev/
       agent_image: defenseunicorns.com/zarf-agent-fips
       # renovate-digest: datasource=docker depName=cgr.dev/defenseunicorns.com/zarf-agent-fips versioning=docker
-      agent_image_tag: v1.0.1@sha256:8323f107164bf702b20ca56fd4282e00b5f6fde0e2499b5b1abb445fc1100047
+      agent_image_tag: v1.1.0@sha256:d2d27d6d33125a710d2fc850d7700ccf8a47dbbad22d8efcf815b41e68eef407
 
       registry_image_domain: cgr.dev/
       registry_image: defenseunicorns.com/distribution-fips
       # renovate-digest: datasource=docker depName=cgr.dev/defenseunicorns.com/distribution-fips versioning=docker
-      registry_image_tag: v3.1.2@sha256:3a92b5be680fd0c76302973208ff038e1eb3dea2449ffef7c78e86ef38ee2973
+      registry_image_tag: v3.1.3@sha256:8e6fa47e8b6b81ae80264e1305f9f018703baef42fb4f19aaeac9b5d9d4fd1cc
 
       proxy_image_domain: cgr.dev/
       proxy_image: defenseunicorns.com/socat-fips
       # renovate-digest: datasource=docker depName=cgr.dev/defenseunicorns.com/socat-fips versioning=docker
-      proxy_image_tag: 1.8.1.3@sha256:5e8ec96504373fc1d7724d2015fa994a0f3d148133090c4c69791541e50e3eaf
+      proxy_image_tag: 1.8.1.3@sha256:5e973b09d2f25658796e70dd9c4f4318e435f7e72223ceca423cd3ff33dbdec8
 
       # renovate-digest: datasource=docker depName=cgr.dev/defenseunicorns.com/gitea-fips versioning=docker
       gitea_image: cgr.dev/defenseunicorns.com/gitea-fips:v1.27.3@sha256:d39562815b5affb77f38a5f9a0768581359986ea44fce4f6d94fdae2049871a4
