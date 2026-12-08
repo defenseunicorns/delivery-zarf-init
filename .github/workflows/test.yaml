@@ -34,7 +34,7 @@ jobs:
         if: startsWith(github.head_ref, 'renovate/')
         with:
           # renovate: datasource=github-tags depName=defenseunicorns/uds-cli versioning=semver
-          version: v0.42.0
+          version: v0.43.0
 
       - name: Check Renovate readiness
         if: startsWith(github.head_ref, 'renovate/')
@@ -75,7 +75,7 @@ jobs:
       - uses: defenseunicorns/setup-uds@v1.0.2
         with:
           # renovate: datasource=github-tags depName=defenseunicorns/uds-cli versioning=semver
-          version: v0.42.0
+          version: v0.43.0
 
       - name: Validate Zarf values
         run: uds run test-zarf-values --no-progress
@@ -101,7 +101,7 @@ jobs:
       - uses: defenseunicorns/setup-uds@v1.0.2
         with:
           # renovate: datasource=github-tags depName=defenseunicorns/uds-cli versioning=semver
-          version: v0.42.0
+          version: v0.43.0
 
       - name: Environment setup
         run: |
@@ -143,7 +143,7 @@ jobs:
       - uses: defenseunicorns/setup-uds@v1.0.2
         with:
           # renovate: datasource=github-tags depName=defenseunicorns/uds-cli versioning=semver
-          version: v0.42.0
+          version: v0.43.0
 
       - name: Environment setup
         run: |
