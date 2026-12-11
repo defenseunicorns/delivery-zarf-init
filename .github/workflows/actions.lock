@@ -10,7 +10,7 @@ workflows:
         - 'defenseunicorns/setup-uds@v1.0.2'
     '.github/workflows/lint.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.5.0'
+        - 'jdx/mise-action@v5.6.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
@@ -39,8 +39,8 @@ dependencies:
         commit: 'sha1-d6add59d4c2ca789ed7c92741e91bd340b4e950b'
         owner_id: 87975021
         repo_id: 866727340
-    'jdx/mise-action@v5.5.0':
-        ref: 'v5.5.0'
-        commit: 'sha1-7e2b3c3d1450331892809a84e22e30e3f52c1e92'
+    'jdx/mise-action@v5.6.0':
+        ref: 'v5.6.0'
+        commit: 'sha1-138657d3802327733c2c415677eb495ff96a46ca'
         owner_id: 216188
         repo_id: 738284564
