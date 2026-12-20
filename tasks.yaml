@@ -7,10 +7,10 @@ includes:
   - package: ./tasks/package.yaml
   - test: ./tasks/test.yaml
   - values: ./tasks/values.yaml
-  # renovate: datasource=github-tags depName=defenseunicorns/uds-common versioning=semver currentValue=v1.35.0
-  - create: https://raw.githubusercontent.com/defenseunicorns/uds-common/b77917738960da181ff6d843d5cc13a7a5df984d/tasks/create.yaml
-  # renovate: datasource=github-tags depName=defenseunicorns/uds-common versioning=semver currentValue=v1.35.0
-  - actions: https://raw.githubusercontent.com/defenseunicorns/uds-common/b77917738960da181ff6d843d5cc13a7a5df984d/tasks/actions.yaml
+  # renovate: datasource=github-tags depName=defenseunicorns/uds-common versioning=semver currentValue=v1.35.1
+  - create: https://raw.githubusercontent.com/defenseunicorns/uds-common/490e0a606bcdd36d3f7de7a640c05c3434c680b4/tasks/create.yaml
+  # renovate: datasource=github-tags depName=defenseunicorns/uds-common versioning=semver currentValue=v1.35.1
+  - actions: https://raw.githubusercontent.com/defenseunicorns/uds-common/490e0a606bcdd36d3f7de7a640c05c3434c680b4/tasks/actions.yaml
 
 variables:
   # renovate: datasource=docker depName=ghcr.io/zarf-dev/zarf/agent versioning=docker
