@@ -3,10 +3,10 @@
 
 // See https://pkl-lang.org/vscode/current/installation.html for the Pkl VS Code extension.
 
-amends "package://github.com/jdx/hk/releases/download/v2.17.0/hk@2.17.0#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v2.17.0/hk@2.17.0#/Builtins.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Builtins.pkl"
 
-min_hk_version = "2.17.0"
+min_hk_version = "2.18.0"
 exclude = List(".zarf-src/**", "build/**", "dist/**", "tmp/**")
 
 local checks = new Mapping<String, Step> {
@@ -40,7 +40,7 @@ local checks = new Mapping<String, Step> {
     }
   }
   ["fix-smartquotes"] = Builtins.fix_smart_quotes
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
   ["actions-lock"] {
     glob = List(".github/actions/**", ".github/workflows/**")
     check = """
